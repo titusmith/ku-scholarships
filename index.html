@@ -5,37 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>KU Design Scholarship Finder</title>
 <meta name="description" content="KU design students answer a few private questions and see which verified scholarships fit them.">
+<link rel="preload" href="https://kansas.design/ds/DMSans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://kansas.design/ds/kansas-design.css">
 <style>
 /* Layout: KU Design Job Leads family. Nav bar, page head, answers panel on the left (sticky on desktop, collapsible on phones), matched scholarship cards on the right, dark footer */
-:root{
-  --bg:#FAFAFA;--fg:#262626;--card:#FFFFFF;--muted:#F0F2F5;--muted-fg:#666666;
-  --border:#E0E0E0;--primary:#0049B8;--primary-fg:#FFFFFF;--accent:#E6EFFF;--accent-fg:#0049B8;--ring:#0049B8;
-  --ku-gray:#333333;--foot-fg:#BDBDBD;--foot-hi:#FFFFFF;--foot-dim:#8A8A8A;
-  --ok-bg:#D1FAE5;--ok-fg:#065F46;--ok-bd:#A7F3D0;
-  --q-bg:#FEF3C7;--q-fg:#92400E;--q-bd:#FDE68A;
-  --no-bg:#F0F2F5;--no-fg:#6B6B6B;--no-bd:#E0E0E0;
-  --grp-bg:#EDE9FE;--grp-fg:#5B21B6;--grp-bd:#DDD6FE;
-  --radius:.5rem;
-  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#121212;--fg:#F2F2F2;--card:#1A1A1A;--muted:#262626;--muted-fg:#A6A6A6;
-  --border:#333333;--primary:#3D86F5;--primary-fg:#FFFFFF;--accent:#1A3366;--accent-fg:#99C2FF;--ring:#3D86F5;
-  --ku-gray:#1F1F1F;
-  --ok-bg:#0F2F24;--ok-fg:#6EE7B7;--ok-bd:#14463A;
-  --q-bg:#35270B;--q-fg:#FCD34D;--q-bd:#4D3910;
-  --no-bg:#262626;--no-fg:#9A9A9A;--no-bd:#333333;
-  --grp-bg:#2A1F4A;--grp-fg:#C4B5FD;--grp-bd:#3B2C66;
-  color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#121212;--fg:#F2F2F2;--card:#1A1A1A;--muted:#262626;--muted-fg:#A6A6A6;
-  --border:#333333;--primary:#3D86F5;--primary-fg:#FFFFFF;--accent:#1A3366;--accent-fg:#99C2FF;--ring:#3D86F5;
-  --ku-gray:#1F1F1F;
-  --ok-bg:#0F2F24;--ok-fg:#6EE7B7;--ok-bd:#14463A;
-  --q-bg:#35270B;--q-fg:#FCD34D;--q-bd:#4D3910;
-  --no-bg:#262626;--no-fg:#9A9A9A;--no-bd:#333333;
-  --grp-bg:#2A1F4A;--grp-fg:#C4B5FD;--grp-bd:#3B2C66;
-  color-scheme:dark}
+:root{}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+:root[data-theme="dark"]{color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
 button,input{font:inherit;color:inherit}
